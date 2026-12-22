@@ -1,0 +1,30 @@
+SMART HOME ENERGY MONITORING SYSTEM
+
+1. Appliance Management
+2. Record Energy Consumption
+3. Electricity Bill
+4. Energy Report and Alerts
+5. Exit
+
+Example test:
+Add appliance:
+ID: 1
+Name: Fan
+Power: 75
+Hours per day: 8
+
+Record consumption:
+Appliance ID: 1
+Day: 1
+Reading type: T
+Sample temperature: 28
+Consumption recorded: 0.600 kWh
+
+Electricity Bill:
+Total recorded energy : 0.600 kWh
+Rate per unit         : Rs. 6.50
+Estimated bill        : Rs. 3.90
+Monthly budget        : Rs. 1000.00
+Good: Estimated bill is within the budget.
+
+Note: Output depends on the values entered by the user. This is an example, not a screenshot.
